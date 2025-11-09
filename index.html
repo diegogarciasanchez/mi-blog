@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog de Diego García</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>🌐 Blog de Diego García</h1>
+
+    <!-- Menú -->
+    <nav class="menu">
+      <ul id="menuList">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="entradas/entrada1.html">HTML5</a></li>
+        <li><a href="entradas/entrada2.html">CSS3</a></li>
+        <li><a href="entradas/entrada3.html">JavaScript</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+      </ul>
+    </nav>
+
+    <!-- Botones -->
+    <div class="header-buttons">
+      <button id="modoOscuroBtn">🌙 Modo oscuro</button>
+      <button id="cambiarColoresBtn">🎨 Cambiar colores</button>
+      <button id="menuBtn" class="menu-btn">☰</button>
+    </div>
+  </header>
+
+  <!-- INTRO -->
+  <main>
+    <section class="intro">
+      <h2>Bienvenido al Blog de Diego García</h2>
+      <p>
+        Este blog está creado con HTML5, CSS3 y JavaScript.  
+        Aquí comparto mis primeras prácticas aprendiendo desarrollo web.  
+        Explora las entradas, usa el modo oscuro y prueba los nuevos botones interactivos.
+      </p>
+    </section>
+
+    <!-- TARJETAS -->
+    <section class="entradas">
+      <div class="card html">
+        <h3>Entrada 1: HTML5</h3>
+        <p>Cómo se estructura una página web desde cero.</p>
+        <a class="btn" href="entradas/entrada1.html">Leer más</a>
+      </div>
+
+      <div class="card css">
+        <h3>Entrada 2: CSS3</h3>
+        <p>Dar estilo, colores y diseño moderno a un sitio web.</p>
+        <a class="btn" href="entradas/entrada2.html">Leer más</a>
+      </div>
+
+      <div class="card js">
+        <h3>Entrada 3: JavaScript</h3>
+        <p>Crear interactividad, botones y efectos dinámicos.</p>
+        <a class="btn" href="entradas/entrada3.html">Leer más</a>
+      </div>
+    </section>
+
+    <!-- RECURSOS ÚTILES -->
+    <section id="recursos" class="recursos">
+      <h2>🔗 Recursos útiles para aprender programación</h2>
+      <ul>
+        <li><a target="_blank" href="https://developer.mozilla.org/es/docs/Web/HTML">Aprender HTML5</a></li>
+        <li><a target="_blank" href="https://developer.mozilla.org/es/docs/Web/CSS">Aprender CSS3</a></li>
+        <li><a target="_blank" href="https://developer.mozilla.org/es/docs/Web/JavaScript">Aprender JavaScript</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p id="footerText"></p>
+    <button id="arribaBtn" class="arriba">⬆ Volver arriba</button>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
